@@ -30,17 +30,10 @@ Enlace a los resultados: [Resultados formulario](https://docs.google.com/spreads
 
 
 
-
-
-
-
-
-
-
-
-
-
-
 ## Sección B: Definición de requisitos (Definition)
 
 ### 2. Definición Funcional
+
+**Historia de Usuario Principal (User Story)**:
+-  Como profesional ocupado, quiero que mis correos, documentos y archivos importantes se clasifiquen automáticamente según mis hábitos de trabajo y prioridad, para acceder a ellos rápidamente, no perder inforación crítica, evitar retrasos y reducir el estrés diario.
+
