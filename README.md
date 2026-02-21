@@ -5,6 +5,12 @@
 ## Sección A: Evidencia de Campo (Discovery)
 
 ### 1. El Problema (Discovery)
+- **¿Qué duele?:**
+["Tarde mucho tiempo en encontrar un correo importante del trabajo"] 
+- **Frecuencia:**
+[Es un problema recurrente con una frecuencia promedio de (3/5), reportado por 4 personas.]
+- **La solución soñada:**
+[Que pueda organizarme la información a partir de mis hábitos de trabajo y simplificar las tareas.]
 
 
 
