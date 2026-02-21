@@ -37,3 +37,21 @@ Enlace a los resultados: [Resultados formulario](https://docs.google.com/spreads
 **Historia de Usuario Principal (User Story)**:
 -  Como profesional ocupado, quiero que mis correos, documentos y archivos importantes se clasifiquen automáticamente según mis hábitos de trabajo y prioridad, para acceder a ellos rápidamente, no perder inforación crítica, evitar retrasos y reducir el estrés diario.
 
+**Criterios de Aceptación:**
+
+- El sistema debe funcionar en dispositivos móviles, tablets y escritorio.
+- La interfaz debe ser clara y comprensible para uso fácil.
+- El sistema debe clasificar automáticamente los correos y documentos según la frecuencia de uso, relevancia y hábitos.
+- La solución debe notificar la información más importante, para que el usuario identifique rápidamente lo prioritario.
+- Los cambios deben reflejarse inmediatamente en la organización.
+- El usuario debe poder buscar por palabra clave, para localizar información rápidamente.
+
+
+**Requisitos Funcionales (Draft Técnico):**
+
+- **RF-01 (Autenticación):** El sistema debe validar usuarios mediante login seguro, para que solo personas aurorizadas puedan acceder a su información.
+- **RF-02 (Conexión):** El sistema debe registrar y guardar correos, documentos y metadatos en la base de datos, para asegurar el acceso rápido y confiable a la información.
+- **RF-03 (Notificaciones):** El sistema debe notificar al usuario mediante alertas en la interfaz o notificaciones push cuando lleguen correos o documentos de alta prioridad, para atenderlos sin perder el tiempo.
+- **RF-04 (Actualización):** El sistema debe integrar un servicio que detecte automáticamente nuevos correos o documentos en la base de datos y actualice la calsificación en tiempo real.
+ - **RF-05 (Rendimiento):** El sistema debe cargar los paneles de información en menos de 3 segundos.
+ - **RF-06 (escalabilidad):** El sistema debe soportar al menos 1000 documentos y correos por usuario sin afectar el rendimiento.
