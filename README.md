@@ -20,7 +20,13 @@ Así mismo, las áreas de trámites y burocracia y coordinación también obtuvi
 
 En general, los resultados reflejan que muchas personas sienten que invierten más tiempo del necesario en tareas que podrían simplificarse si existiera una mejor organización y gestión de la información. 
 
+![alt text](<Captura de pantalla 2026-02-14 231612.png>) 
+![alt text](<Captura de pantalla 2026-02-14 231649.png>)
+![alt text](<Captura de pantalla 2026-02-14 231940.png>)
 
+Enlace al formulario: [Formulario](https://forms.gle/iumRfGhscENdbm5Q9)
+
+Enlace a los resultados: [Resultados formulario](https://docs.google.com/spreadsheets/d/1efriLZrANVvPCIoemXTAesvmmLtD7KxLnJZwUsD0h7w/edit?usp=sharing) 
 
 
 
